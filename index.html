@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <header>
+    <div class="logo">
+      <img src="logo.jpg" width="100" height="150" alt="Logo">
+    </div>
+
+    <nav>
+      <a href=" ">Home</a >
+      <a href="#about">About</a >
+      <a href="#projects">Projects</a >
+      <a href="#contact">Contact</a >
+    </nav>
+  </header>
+
+  <!-- HERO -->
+
+  <section class="hero" id="home">
+  <h1>Men <span id="typing"></span></h1>
+  <p>Web Developer | UI Designer | Entrepreneur</p >
+
+  <a href=" " class="btn">View My Work</a >
+  <a href="#contact" class="btn-outline">Contact Me</a >
+</section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <h2>About Me</h2>
+    <p>
+      I am a passionate web developer building modern and responsive websites.
+      I love clean design and professional user experience.
+    </p >
+  </section>
+
+  <!-- PROJECTS -->
+<section id="projects" class="section">
+  <h2>My Projects</h2>
+
+  <div class="projects">
+
+    <div class="card">
+      <h3>Portfolio Website</h3>
+      <p>HTML + CSS + JS</p >
+    </div>
+
+    <div class="card">
+      <h3>To-Do App</h3>
+      <p>JavaScript Project</p >
+    </div>
+  </div>
+</section>
+  
+  </div>
+</section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section">
+    <h2>Contact Me</h2>
+
+    <form>
+      <input type="text" placeholder="Sizin Adynyz">
+      <input type="email" placeholder="Sizin Emailiniz">
+      <textarea placeholder="Habar"></textarea>
+      <button type="submit">Ugratmak</button>
+    </form>
+  </section>
+<script>
+// ===== Smooth scroll (menu basylanda ýumşak geçiş) =====
+document.querySelectorAll('a[href^="#"]').forEach(link => {
+  link.addEventListener("click", function(e) {
+    e.preventDefault();
+    document.querySelector(this.getAttribute("href")).scrollIntoView({
+      behavior: "smooth"
+    });
+  });
+});
+
+
+// ===== Scroll animation (elementler çykanda görünýär) =====
+const elements = document.querySelectorAll(".section, .card, .hero");
+
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.style.opacity = 1;
+      entry.target.style.transform = "translateY(0)";
+    }
+  });
+});
+
+elements.forEach(el => {
+  el.style.opacity = 0;
+  el.style.transform = "translateY(40px)";
+  observer.observe(el);
+});
+
+
+
+</script>
+  <footer>
+    <p>© 2026 Yazgeldi Devoloper</p >
+  </footer>
+
+</body>
+</html>

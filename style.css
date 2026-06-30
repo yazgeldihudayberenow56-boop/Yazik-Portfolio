@@ -1,0 +1,154 @@
+body {
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+  background: #050505;
+  color: #fff;
+}
+
+/* GOLD THEME */
+:root {
+  --gold: #d4af37;
+  --dark: #050505;
+  --card: #111;
+}
+
+/* smooth scroll */
+html {
+  scroll-behavior: smooth;
+}
+/* NAVBAR */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  background: #000;
+  border-bottom: 1px solid gold;
+}
+
+.logo img {
+  height: 50px;
+}
+
+nav a {
+  color: gold;
+  margin: 0 15px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: white;
+}
+
+/* HERO */
+.hero {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.hero h1 span {
+  color: var(--gold);
+}
+
+.btn, .btn-outline {
+  margin-top: 20px;
+  padding: 12px 25px;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.btn {
+  background: var(--gold);
+  color: black;
+}
+
+.btn-outline {
+  border: 1px solid var(--gold);
+  color: var(--gold);
+}
+
+.btn:hover {
+  transform: scale(1.05);
+}
+
+.btn-outline:hover {
+  background: var(--gold);
+  color: black;
+}
+
+/* SECTIONS */
+.section {
+  padding: 80px 50px;
+  text-align: center;
+}
+
+h2 {
+  color: gold;
+}
+
+/* PROJECTS */
+.projects {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--gold);
+  padding: 20px;
+  width: 250px;
+  border-radius: 10px;
+  transition: 0.4s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 30px rgba(212, 175, 55, 0.3);
+}
+
+/* CONTACT */
+form {
+  display: flex;
+  flex-direction: column;
+  width: 300px;
+  margin: auto;
+}
+
+input, textarea {
+  margin: 10px 0;
+  padding: 10px;
+  background: #111;
+  border: 1px solid gold;
+  color: white;
+}
+
+button {
+  background: gold;
+  color: black;
+  padding: 10px;
+  border: none;
+  cursor: pointer;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  border-top: 1px solid gold;
+}
+
+#typing{
+  color: gold;
+  border-right: 2px solid gold;
+  padding-right: 5px;
+  white-space: nowrap;
+}
